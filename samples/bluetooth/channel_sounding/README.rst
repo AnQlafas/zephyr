@@ -17,6 +17,10 @@ The connected CS sample shows how to set up regular channel sounding procedures 
 between two devices.
 It can be found under :zephyr_file:`samples/bluetooth/channel_sounding/connected_cs`
 
+A Ranging Service based reflector sample is also available for peers that expect the
+Bluetooth RAS profile.
+It can be found under :zephyr_file:`samples/bluetooth/channel_sounding/ras_reflector`
+
 A basic distance estimation algorithm is included in both.
 The Channel Sounding feature does not mandate a specific algorithm for computing distance estimates,
 but the mathematical representation described in [#phase_and_amplitude]_ and [#rtt_packets]_ is used

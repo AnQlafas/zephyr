@@ -1,0 +1,13 @@
+sample:
+  description: Channel Sounding reflector with the Ranging Service responder.
+  name: Bluetooth Channel Sounding RAS Reflector
+tests:
+  sample.bluetooth.channel_sounding.ras_reflector:
+    build_only: true
+    harness: bluetooth
+    platform_allow:
+      - qemu_cortex_m3
+    integration_platforms:
+      - qemu_cortex_m3
+    tags:
+      - bluetooth
